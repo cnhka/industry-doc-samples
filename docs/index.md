@@ -16,3 +16,12 @@
 - [Warnings](medical/warnings.md)
 - [Error Codes](medical/error-codes.md)
 - [Privacy](medical/privacy.md)
+
+## Related Documentation
+
+- Weather API Docs: https://cnhka.github.io/weather-api-docs/
+- AI Text Evaluation: https://cnhka.github.io/ai-text-eval/
+
+---
+
+Copyright (c) 2026 cnhka. Sample documentation for portfolio only. All rights reserved.

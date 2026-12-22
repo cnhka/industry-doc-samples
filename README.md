@@ -16,3 +16,8 @@ Online docs: https://cnhka.github.io/industry-doc-samples/
 
 - Weather API Docs: https://cnhka.github.io/weather-api-docs/
 - AI Text Evaluation: https://cnhka.github.io/ai-text-eval/
+
+## Related Documentation
+
+- Weather API Docs: https://cnhka.github.io/weather-api-docs/
+- AI Text Evaluation: https://cnhka.github.io/ai-text-eval/
